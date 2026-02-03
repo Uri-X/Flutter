@@ -5,7 +5,7 @@ Gridview is a component or a widget that is used to display items in 2Dimension 
 For Gridview builder, we use it when we have many items or data coming dynamically, like from a list or an API.
 The main idea around it, is to build on demand, and its best used for a large set of lists. One use case for this is as seen on ecommerce websites like Alibaba & Amazon.
 
-The 3 properties it replies on are Item count, itemBuilder & gridDelegate
+The 3 properties it relies on are Item count, itemBuilder & gridDelegate
 
 ##screenshot
  ![GridView Demo](GVBuilder.jpg)
