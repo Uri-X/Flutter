@@ -23,7 +23,7 @@ class ExtentGridScreen extends StatelessWidget {
       body: Padding(
         padding: const EdgeInsets.all(12.0),
         child: GridView.extent(
-          maxCrossAxisExtent: 220.0,       // Key property – controls max width of each item
+          maxCrossAxisExtent: 100.0,       // Key property – controls max width of each item
           mainAxisSpacing: 12.0,
           crossAxisSpacing: 12.0,
           childAspectRatio: 0.75,          // Adjust for portrait (0.75), square (1.0), etc.
